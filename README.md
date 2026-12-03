@@ -197,3 +197,117 @@ Request:
   "email": "user@finflow.com",
   "full_name": "Example User",
   "password": "SecurePassword
+}
+
+Successful response:
+
+{
+  "id": 1,
+  "email": "user@finflow.com",
+  "full_name": "Example User",
+  "is_active": true,
+  "created_at": "2026-12-02T20:00:00Z"
+}
+
+Passwords are hashed using Argon2 and are never returned by the API.
+
+Roadmap
+The project is being developed incrementally.
+
+Phase 1 — Backend Foundation
+
+FastAPI application setup
+
+PostgreSQL integration
+
+SQLAlchemy ORM
+
+Alembic migrations
+
+Environment configuration
+
+User model
+
+User registration and retrieval
+
+Password hashing with Argon2
+
+Phase 2 — Authentication & Financial Core
+
+JWT authentication
+
+Protected API endpoints
+
+User account management
+
+Financial accounts
+
+Transaction management
+
+Transaction history
+
+Phase 3 — Event Tracking & Data Engineering
+
+Application event tracking
+
+Event collection architecture
+
+Data ingestion pipelines
+
+Data transformation
+
+Analytical data models
+
+Phase 4 — Growth & Experimentation
+
+Feature flags
+
+A/B testing framework
+
+Experiment assignment
+
+Conversion tracking
+
+Retention analysis
+
+Experiment performance metrics
+
+Phase 5 — Analytics & Visualization
+
+Growth analytics dashboard
+
+Funnel analysis
+
+User behavior analysis
+
+Experiment results visualization
+
+Product performance indicators
+
+Project Goals
+
+FinFlow aims to demonstrate practical experience in:
+
+Designing and developing REST APIs.
+
+Building backend services with Python.
+
+Relational database modeling and management.
+
+Secure user authentication and authorization.
+
+Data ingestion and transformation pipelines.
+
+Event-driven analytics.
+
+Experimentation and feature management.
+
+Product analytics and growth metrics.
+
+Author
+
+Eric Almeida
+
+Data Engineer | Python | SQL | Databricks | Backend Engineering
+
+GitHub: https://github.com/ericrva
