@@ -198,9 +198,11 @@ Request:
   "full_name": "Example User",
   "password": "SecurePassword
 }
+```
 
 Successful response:
 
+```json
 {
   "id": 1,
   "email": "user@finflow.com",
@@ -208,6 +210,7 @@ Successful response:
   "is_active": true,
   "created_at": "2026-12-02T20:00:00Z"
 }
+```
 
 Passwords are hashed using Argon2 and are never returned by the API.
 
