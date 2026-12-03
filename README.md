@@ -1,96 +1,199 @@
-\# FinFlow — Growth Experimentation Platform
+# FinFlow — Fintech Growth & Experimentation Platform
 
+A fintech application designed to demonstrate backend engineering, data engineering, product analytics, and growth experimentation.
 
+FinFlow is an educational project that simulates the technical foundations of a digital financial platform, with a focus on scalable APIs, data-driven product development, and experimentation.
 
-A fintech application built to demonstrate full-stack engineering, data analytics, and growth experimentation.
+> **Disclaimer:** FinFlow is a fictional educational project. It does not process real financial transactions or handle real money.
 
+---
 
+## Project Overview
 
-\## Overview
+The goal of FinFlow is to build a fintech platform that combines application development with data engineering and product analytics.
 
+The project explores how backend systems, event tracking, data pipelines, and experimentation frameworks can work together to support product growth and data-driven decisions.
 
+The development is organized into incremental stages, starting with the backend foundation and evolving toward financial operations, analytics, and experimentation capabilities.
 
-FinFlow is a simulated financial platform designed to explore how product engineering and data-driven experimentation can improve user experience and business performance.
+## Technology Stack
 
+| Category | Technologies |
+|---|---|
+| Backend | Python, FastAPI |
+| Database | PostgreSQL |
+| ORM | SQLAlchemy |
+| Database Migrations | Alembic |
+| Validation & Configuration | Pydantic, Pydantic Settings |
+| Password Security | Argon2 |
+| Infrastructure | Docker, Docker Compose |
+| Testing | Pytest |
+| API Documentation | OpenAPI, Swagger UI |
 
+Additional technologies will be introduced as the project evolves.
 
-\## Main Features
+## Current Features
 
+### Backend API
+- REST API built with FastAPI.
+- Automatic API documentation through Swagger UI.
+- Health check endpoint.
+- Modular application structure.
 
+### User Management
+- User registration.
+- User listing.
+- User lookup by ID.
+- Email uniqueness validation.
+- Password hashing using Argon2.
+- Input and response validation using Pydantic.
 
-\- User registration and authentication
+### Database
+- PostgreSQL database running through Docker Compose.
+- SQLAlchemy ORM integration.
+- Database connection management.
+- Schema versioning with Alembic.
+- Initial user database model.
 
-\- Digital wallet simulation
-
-\- Transaction management
-
-\- Event tracking and analytics
-
-\- Feature flags
-
-\- A/B testing experiments
-
-\- Conversion and retention analysis
-
-
-
-\## Technology Stack
-
-
-
-\- Frontend: React Native, Expo, TypeScript
-
-\- Backend: Python, FastAPI
-
-\- Database: PostgreSQL
-
-\- Cache: Redis
-
-\- Analytics: Python, SQL
-
-\- Infrastructure: Docker
-
-\- CI/CD: GitHub Actions
-
-
-
-\## Project Structure
-
-
+## Project Structure
 
 ```text
-
 finflow/
-
-├── frontend/
-
 ├── backend/
-
+│   └── api/
+│       ├── app/
+│       │   ├── core/
+│       │   │   ├── config.py
+│       │   │   └── security.py
+│       │   ├── db/
+│       │   │   ├── dependencies.py
+│       │   │   └── session.py
+│       │   ├── models/
+│       │   │   └── user.py
+│       │   ├── routers/
+│       │   │   ├── health.py
+│       │   │   └── users.py
+│       │   ├── schemas/
+│       │   │   └── user.py
+│       │   └── main.py
+│       ├── migrations/
+│       ├── tests/
+│       ├── alembic.ini
+│       └── requirements.txt
 ├── analytics/
-
-├── infrastructure/
-
 ├── experiments/
-
+├── frontend/
+├── infrastructure/
 ├── docs/
-
-└── tests/
-
+├── .env.example
+├── .gitignore
+├── docker-compose.yml
+└── README.md
 ```
 
+## Getting Started
 
+### Prerequisites
 
-\## Status
+- Python 3.14
+- Docker Desktop
+- Git
 
+### 1. Clone the repository
 
+```bash
+git clone https://github.com/ericrva/finflow-growth-platform.git
 
-Under active development.
+cd finflow-growth-platform
+```
 
+### 2. Configure environment variables
 
+Create your local environment file:
 
-\## Disclaimer
+```bash
+cp .env.example .env
+```
 
+Configure the PostgreSQL credentials in `.env`.
 
+The PostgreSQL password must match the value configured in Docker Compose.
 
-FinFlow is an educational portfolio project. It does not process real financial transactions or handle real money.
+Never commit your `.env` file.
 
+### 3. Start PostgreSQL
+
+```bash
+docker compose up -d
+```
+
+Check the container:
+
+```bash
+docker compose ps
+```
+
+### 4. Set up the Python environment
+
+On Windows using Git Bash:
+
+```bash
+py -3.14 -m venv .venv
+
+source .venv/Scripts/activate
+```
+
+Install dependencies:
+
+```bash
+pip install -r backend/api/requirements.txt
+```
+
+### 5. Apply database migrations
+
+From the project root:
+
+```bash
+cd backend/api
+
+alembic upgrade head
+```
+
+### 6. Start the API
+
+```bash
+fastapi dev app/main.py
+```
+
+The API will be available at:
+
+http://127.0.0.1:8000
+
+### 7. Access API documentation
+
+Swagger UI:
+
+http://127.0.0.1:8000/docs
+
+OpenAPI specification:
+
+http://127.0.0.1:8000/openapi.json
+
+## API Endpoints
+
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | `/health` | API health check |
+| POST | `/users` | Register a new user |
+| GET | `/users` | List registered users |
+| GET | `/users/{user_id}` | Retrieve a user by ID |
+
+### User Registration Example
+
+Request:
+
+```json
+{
+  "email": "user@finflow.com",
+  "full_name": "Example User",
+  "password": "SecurePassword
