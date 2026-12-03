@@ -212,104 +212,68 @@ Successful response:
 }
 ```
 
-Passwords are hashed using Argon2 and are never returned by the API.
+Passwords are hashed using Argon2 and are never returned by the API.Passwords are hashed using Argon2 and are never returned by the API.
 
-Roadmap
+## Roadmap
+
 The project is being developed incrementally.
 
-Phase 1 — Backend Foundation
+### Phase 1 — Backend Foundation
+- [x] FastAPI application setup
+- [x] PostgreSQL integration
+- [x] SQLAlchemy ORM
+- [x] Alembic migrations
+- [x] Environment configuration
+- [x] User model
+- [x] User registration and retrieval
+- [x] Password hashing with Argon2
 
-FastAPI application setup
+### Phase 2 — Authentication & Financial Core
+- [ ] JWT authentication
+- [ ] Protected API endpoints
+- [ ] User account management
+- [ ] Financial accounts
+- [ ] Transaction management
+- [ ] Transaction history
 
-PostgreSQL integration
+### Phase 3 — Event Tracking & Data Engineering
+- [ ] Application event tracking
+- [ ] Event collection architecture
+- [ ] Data ingestion pipelines
+- [ ] Data transformation
+- [ ] Analytical data models
 
-SQLAlchemy ORM
+### Phase 4 — Growth & Experimentation
+- [ ] Feature flags
+- [ ] A/B testing framework
+- [ ] Experiment assignment
+- [ ] Conversion tracking
+- [ ] Retention analysis
+- [ ] Experiment performance metrics
 
-Alembic migrations
+### Phase 5 — Analytics & Visualization
+- [ ] Growth analytics dashboard
+- [ ] Funnel analysis
+- [ ] User behavior analysis
+- [ ] Experiment results visualization
+- [ ] Product performance indicators
 
-Environment configuration
-
-User model
-
-User registration and retrieval
-
-Password hashing with Argon2
-
-Phase 2 — Authentication & Financial Core
-
-JWT authentication
-
-Protected API endpoints
-
-User account management
-
-Financial accounts
-
-Transaction management
-
-Transaction history
-
-Phase 3 — Event Tracking & Data Engineering
-
-Application event tracking
-
-Event collection architecture
-
-Data ingestion pipelines
-
-Data transformation
-
-Analytical data models
-
-Phase 4 — Growth & Experimentation
-
-Feature flags
-
-A/B testing framework
-
-Experiment assignment
-
-Conversion tracking
-
-Retention analysis
-
-Experiment performance metrics
-
-Phase 5 — Analytics & Visualization
-
-Growth analytics dashboard
-
-Funnel analysis
-
-User behavior analysis
-
-Experiment results visualization
-
-Product performance indicators
-
-Project Goals
+## Project Goals
 
 FinFlow aims to demonstrate practical experience in:
 
-Designing and developing REST APIs.
+- Designing and developing REST APIs.
+- Building backend services with Python.
+- Relational database modeling and management.
+- Secure user authentication and authorization.
+- Data ingestion and transformation pipelines.
+- Event-driven analytics.
+- Experimentation and feature management.
+- Product analytics and growth metrics.
 
-Building backend services with Python.
+## Author
 
-Relational database modeling and management.
-
-Secure user authentication and authorization.
-
-Data ingestion and transformation pipelines.
-
-Event-driven analytics.
-
-Experimentation and feature management.
-
-Product analytics and growth metrics.
-
-Author
-
-Eric Almeida
+**Eric Almeida**
 
 Data Engineer | Python | SQL | Databricks | Backend Engineering
 
