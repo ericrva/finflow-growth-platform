@@ -196,7 +196,7 @@ Request:
 {
   "email": "user@finflow.com",
   "full_name": "Example User",
-  "password": "SecurePassword
+  "password": "SecurePassword123"
 }
 ```
 
