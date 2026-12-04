@@ -162,7 +162,7 @@ alembic upgrade head
 ### 6. Start the API
 
 ```bash
-fastapi dev app/main.py
+fastapi dev backend/api/app/main.py
 ```
 
 The API will be available at:
