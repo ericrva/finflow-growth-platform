@@ -229,8 +229,8 @@ The project is being developed incrementally.
 - [x] Password hashing with Argon2
 
 ### Phase 2 — Authentication & Financial Core
-- [ ] JWT authentication
-- [ ] Protected API endpoints
+- [x] JWT authentication
+- [x] Protected API endpoints
 - [ ] User account management
 - [ ] Financial accounts
 - [ ] Transaction management
