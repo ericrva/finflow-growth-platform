@@ -1,5 +1,5 @@
 from fastapi import FastAPI
-from app.routers import health, users
+from app.routers import auth, health, users
 
 app = FastAPI(
     title="FinFlow API",
@@ -9,3 +9,4 @@ app = FastAPI(
 
 app.include_router(health.router)
 app.include_router(users.router)
+app.include_router(auth.router)

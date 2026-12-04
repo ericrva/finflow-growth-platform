@@ -7,6 +7,7 @@ from app.core.security import hash_password
 from app.db.dependencies import get_db
 from app.models import User
 from app.schemas.user import UserCreate, UserResponse
+from app.core.dependencies import get_current_user
 
 
 router = APIRouter(
@@ -55,11 +56,12 @@ def create_user(
     return user
 
 
-@router.get("", response_model=list[UserResponse])
+@router.get("/", response_model=list[UserResponse])
 def list_users(
     db: Session = Depends(get_db),
+    current_user: User = Depends(get_current_user),
 ):
-    return db.scalars(select(User).order_by(User.id)).all()
+    return db.query(User).order_by(User.id).all()
 
 
 @router.get("/{user_id}", response_model=UserResponse)
